@@ -10,19 +10,19 @@ Just keep in mind that everything is _very easy_ to do with RPD! So there should
 
 Contents:
 
-* [Building Node Networks using the Available Toolkits](/Building-Node-Networks)
-* [Re-Desiging Toolkits](/Re-Desigining-Toolkits)
-    * [CSS Styles List](/CSS-Styles-List)
-* [Writing Custom Toolkits](/Writing-Custom-Toolkits)
-    * [Custom Node Types](/Custom-Node-Types)
-    * [Custom Channel Types](/Custom-Channel-Types)
-    * [Custom Link Types](/Custom-Link-Types)
-* [Writing Custom Renderers](/Writing-Custom-Renderers)
+* [Building Node Networks using the Available Toolkits](./Building-Node-Networks)
+* [Re-Desiging Toolkits](./Re-Desigining-Toolkits)
+    * [CSS Styles List](./CSS-Styles-List)
+* [Writing Custom Toolkits](./Writing-Custom-Toolkits)
+    * [Custom Node Types](./Custom-Node-Types)
+    * [Custom Channel Types](./Custom-Channel-Types)
+    * [Custom Link Types](./Custom-Link-Types)
+* [Writing Custom Renderers](./Writing-Custom-Renderers)
 
 Class Reference:
 
-* [Model](/Ref:Model)
-* [Node](/Ref:Node)
-* [Inlet](/Ref:Inlet)
-* [Outlet](/Ref:Outlet)
-* [Link](/Ref:Link)
+* [Model](./Ref:Model)
+* [Node](./Ref:Node)
+* [Inlet](./Ref:Inlet)
+* [Outlet](./Ref:Outlet)
+* [Link](./Ref:Link)
