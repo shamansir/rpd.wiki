@@ -6,11 +6,14 @@ This is the documentation portal, which is also planned to be accessible at [Git
 
 For a general info about RPD, please read the [README.md](https://github.com/shamansir/rpd/blob/master/README.md#readme) in the repository.
 
-Just keep in mind that everything is _very easy_ to do with RPD! So there should not be a lot of text in the articles below. :)
+Just keep in mind that everything is _very easy_ to do with RPD! May be you even don't need the documentation, since there's quite enough of things which are easy to get from the code itself and from the examples provided there. So please don't expect a lot of text in the articles below :)
 
 Contents:
 
 * [Building Node Networks using the Available Toolkits](./Building-Node-Networks)
+    * [Core Toolkit](./Toolkit:Core)
+    * [PD Toolkit](./Toolkit:PD)
+    * [HTML Renderer Configuration](./Renderer:HTML)
 * [Re-Desiging Toolkits](./Re-Desigining-Toolkits)
     * [CSS Styles List](./CSS-Styles-List)
 * [Writing Custom Toolkits](./Writing-Custom-Toolkits)
