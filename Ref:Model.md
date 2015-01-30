@@ -1,0 +1,53 @@
+## Description
+
+Stores the Model of the Node Network, the root for all the events.
+
+## Events
+
+* `model/new` — `(Model)` — fired when new model was started;
+* `node/add` — `(Node)` — fired when new node was added to this model;
+* `node/remove` — `(Node)` — fired when a node was removed from this model;
+
+
+## Methods
+
+#### static
+
+* `Model.start([String]) ⇒ Model` — static method to create a new model, takes optional model name;
+
+#### instance
+
+* `model.renderWith(String) ⇒ Model` — use given renderer to render the model, i.e. `'html'`, `'canvas'`, `'svg'`;
+* `model.attachTo(DOMElement) ⇒ Model` — render this model to the given element;
+* `model.addNode(Node) ⇒ Model` — add a node to the model; _don't use it_, though, since new nodes are always automatically added to current model;
+* `model.removeNode(Node) ⇒ Model` — remove node from the model;
+
+## Examples
+
+Create an empty model:
+
+```javascript
+Rpd.Model.start().renderWith('html')
+                 .attachTo(document.body);
+```
+
+Start new model and add a node to it:
+
+```javascript
+Rpd.Model.start().renderWith('html')
+                 .attachTo(document.body);
+// new nodes are added automatically to current model
+var myNode = new Rpd.Node('core/empty', 'Empty');
+```
+
+Subscribe to `node/add` event:
+
+```javascript
+// there's no canvas renderer for now, it's just for an example
+var my_model = Rpd.Model.start('my-model')
+                        .renderWith('canvas')
+                        .attachTo(document.body);
+my_model.event['node/add'].onValue(function(node) {
+    console.log(node);
+});
+```

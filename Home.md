@@ -21,6 +21,8 @@ Contents:
 
 Class Reference:
 
+[General Notes](./Ref:General-Notes)
+
 * [Model](./Ref:Model)
 * [Node](./Ref:Node)
 * [Inlet](./Ref:Inlet)
