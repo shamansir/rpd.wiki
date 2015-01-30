@@ -23,8 +23,8 @@ Stores the Node data. Manages inlets and outlets.
 
 * `node.turnOn()` — turn this node on;
 * `node.turnOff()` — turn this node off;
-* `node.addInlet(type: String, alias: String, [name: String], [default: Any])` ⇒ `Inlet` — add new inlet, by type and alias;
-* `node.addOutlet(type: String, alias: String, [name: String], [default: Any])` ⇒ `Outlet` — add new outlet,  by type and alias;
+* `node.addInlet(type: String, alias: String[, name: String][, default: Any])` ⇒ `Inlet` — add new inlet, by type and alias;
+* `node.addOutlet(type: String, alias: String[, name: String][, default: Any])` ⇒ `Outlet` — add new outlet,  by type and alias;
 * `node.removeInlet(Inlet)` — remove given inlet from this node;
 * `node.removeOutlet(Outlet)` — remove given outlet from this node;
 
@@ -36,7 +36,7 @@ Create node:
 var node = new Rpd.Node('core/empty', 'Empty');
 ```
 
-Create node and add an inlet
+Create node and add an inlet:
 
 ```javascript
 var node = new Rpd.Node('core/custom');
@@ -46,12 +46,12 @@ var inlet = node.addInlet('core/number', 'num');
 Subscribe to `node/process` event:
 
 ```javascript
-// there's no canvas renderer for now, it's just for an example
-var my_model = Rpd.Model.start('my-model')
-                        .renderWith('canvas')
-                        .attachTo(document.body);
-var node = new Rpd.Node('core/empty', 'Empty');
-my_model.event['node/process'].onValue(function(vals) {
+// there's no canvas renderer for now, it's just an example
+var model = Rpd.Model.start('my-model')
+                     .renderWith('canvas')
+                     .attachTo(document.body);
+var node = new Rpd.Node('core/custom', 'Custom');
+node.event['node/process'].onValue(function(vals) {
     var inlets = vals[0],
         outlets = vals[1],
         prev_inlets = vals[2];

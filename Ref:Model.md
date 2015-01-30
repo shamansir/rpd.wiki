@@ -37,17 +37,17 @@ Start new model and add a node to it:
 Rpd.Model.start().renderWith('html')
                  .attachTo(document.body);
 // new nodes are added automatically to current model
-var myNode = new Rpd.Node('core/empty', 'Empty');
+var node = new Rpd.Node('core/empty', 'Empty');
 ```
 
 Subscribe to `node/add` event:
 
 ```javascript
-// there's no canvas renderer for now, it's just for an example
-var my_model = Rpd.Model.start('my-model')
-                        .renderWith('canvas')
-                        .attachTo(document.body);
-my_model.event['node/add'].onValue(function(node) {
+// there's no canvas renderer for now, it's just an example
+var model = Rpd.Model.start('my-model')
+                     .renderWith('canvas')
+                     .attachTo(document.getElementById('target'));
+model.event['node/add'].onValue(function(node) {
     console.log(node);
 });
 ```
