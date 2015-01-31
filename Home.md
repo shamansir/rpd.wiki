@@ -8,7 +8,7 @@ For a general info about RPD, please read the [README.md](https://github.com/sha
 
 Just keep in mind that everything is _very easy_ to do with RPD! May be you even don't need the documentation, since there's quite enough of things which are easy to get from the code itself and from the examples provided there. So please don't expect a lot of text in the articles below :)
 
-Contents:
+#### Contents:
 
 * [Building Node Networks using the Available Toolkits](./Building-Node-Networks)
     * [Core Toolkit](./Toolkit:Core)
@@ -22,7 +22,7 @@ Contents:
     * [Custom Link Types](./Custom-Link-Types)
 * [Writing Custom Renderers](./Writing-Custom-Renderers)
 
-Class Reference:
+#### Class Reference:
 
 [General Notes](./Ref:General-Notes)
 
