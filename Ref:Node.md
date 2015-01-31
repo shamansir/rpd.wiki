@@ -4,10 +4,10 @@ Stores the Node data. Manages inlets and outlets.
 
 ## Events
 
-* `node/turn-on` → `(Node)` — fired when node was added to some model; `{node}`
-* `node/ready` → `(Node)` — fired when all inlets and outlets from [node type definition](./Custom-Node-Types) were added to the node; `{node}`
+* `node/turn-on` → `()` — fired when node was added to some model; `{node}`
+* `node/ready` → `()` — fired when all inlets and outlets from [node type definition](./Custom-Node-Types) were added to the node; `{node}`
 * `node/process` → `(Inlets, Outlets)` — fired on any update in any of the inlets (unless they are _"cold"_), gets the hash-object of inlet values and the hash-object of outlet values; `{inlets, outlets, node}`
-* `node/turn-off` → `(Node)` — fired when node was removed from some model; `{node}`
+* `node/turn-off` → `()` — fired when node was removed from some model; `{node}`
 * `inlet/add` → `(Inlet)` — fired when inlet was added to this node; `{inlet}`
 * `inlet/remove` → `(Inlet)` — fired when inlet was removed from this node; `{inlet}`
 * `inlet/add` → `(Outlet)` — fired when outlet was added to this node; `{outlet}`
