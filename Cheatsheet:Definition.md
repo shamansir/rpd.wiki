@@ -1,3 +1,8 @@
+* [Channel Type](#channel-type)
+* [Node Type](#node-type)
+* [Channel Renderer](#channel-renderer)
+* [Node Renderer](#node-renderer)
+
 ## Channel Type
 
 `Rpd.channeltype(<id>, <Object | Function⇒Object>);`
