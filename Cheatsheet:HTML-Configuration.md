@@ -1,3 +1,9 @@
+## HTML Renderer Configuration
+
+Here's the default configuration object, details are in comments. Hope this is enough.
+
+_(all properties are optional)_
+
 ```javascript
 var default_config = {
     // can be 'quartz' (vertical nodes) or 'pd' (horizontal nodes)
