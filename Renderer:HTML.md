@@ -15,11 +15,11 @@ var default_config = {
     renderNodeList: true,
     // is node list collapsed by default, if shown
     nodeListCollapsed: true,
-    // dimensions of the box used to measure everything
+    // dimensions of the box used to measure node sizes
     boxSize: [ 100, 40 ],
     // width of a link, sometimes it's hard to catch so could be increased
     linkWidth: null, // null means use the value from CSS
-    // a time for value update or error effects on inlets/outlets
+    // a time for value-update or error effects on inlets/outlets
     effectTime: 1000
 };
 ```
