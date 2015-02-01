@@ -12,7 +12,7 @@ _(all properties are optional, except `name` or `alias`, one of them is required
 * `name` : `String` — full name
 * `alias` : `String` — short alias for transfer purposes
 * `default` : `Any` — default value
-* `readonly` : `boolean` — is editable by user
+* `readonly` : `boolean` — is editable by user (`false` by default)
 * `accept` : `Function(Any)` ⇒ `boolean` — accept or decline a value
 * `adapt` : `Function(Any)` ⇒ `Any` — adapt a value before passing
 * `show` : `Function(Any)` ⇒ `string` — show value to a user
@@ -29,8 +29,9 @@ _(all properties are optional)_
 * `inlets` : `Object(alias: Object)`
     * `type` : `<id>` — type of the channel
     * `default` : `Any` — default value
-    * `hidden` : `boolean` — is hidden or not
-    * `readonly` : `boolean` — is editable by user
+    * `hidden` : `boolean` — is hidden or not (`false` by default)
+    * `readonly` : `boolean` — is editable by user (`false` by default)
+    * `cold` : boolean` — if `true`, updates are not triggered with this inlet, but its value is stored (`false` by default)
 * `outlets` : `Object(alias: Object)`
     * `type` : `<id>` — type of the channel
 * `tune`: `Function(KefirStream)` ⇒ `KefirStream` — tune up updates stream
@@ -52,7 +53,7 @@ _(all properties are optional)_
 
 _(all properties are optional)_
 
-* `first` : `Function(DOMElement)` ⇒ `Object(alias: Object)|None`  — prepare node body for rendering, optionally return inlets subscriptions
+* `first` : `Function(DOMElement)` ⇒ `Object(alias: Object)|None`  — prepare node body for rendering, optionally return inlets subscriptions:
     * `default` : `Function()` ⇒ `Any` — if defined, called when inlet should be set to default value, should return it
     * `valueOut` : `KefirStream` — if defined, inlet is subscribed to receive values from given stream
 * `always` : `Function(DOMElement, Object(alias: Any), Object(alias: Any))`  — render node body using inlets and outlets values, called on every inlet update (including hidden ones)
