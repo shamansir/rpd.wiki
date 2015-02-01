@@ -31,12 +31,20 @@ _(all properties are optional)_
     * `default` : `Any` — default value
     * `hidden` : `boolean` — is hidden or not (`false` by default)
     * `readonly` : `boolean` — is editable by user (`false` by default)
-    * `cold` : boolean` — if `true`, updates are not triggered with this inlet, but its value is stored (`false` by default)
+    * `cold` : `boolean` — if `true`, updates are not triggered with this inlet, but its value is stored (`false` by default)
 * `outlets` : `Object(alias: Object)`
     * `type` : `<id>` — type of the channel
 * `tune`: `Function(KefirStream)` ⇒ `KefirStream` — tune up updates stream
 * `process` : `Function(Object(alias: Any)[, Object(alias: Any)])` ⇒ `Object(alias: Any)` — get inlets values and return outlet values; called on every inlet update, expect for "cold" ones
 * `handle`: `Object(event-id: Function)` — subscribe to specific events
+
+## Node Description
+
+`Rpd.nodedescription(<id>, String);`
+
+_Describe a node type this way, optionally. It is a placeholder for future l10n._
+
+_Channel type descriptions are also planned in 2.0 or at some point_
 
 ## Channel Renderer
 
