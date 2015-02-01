@@ -12,7 +12,7 @@ _(all properties are optional, except `name` or `alias`, one of them is required
 * `name` : `String` — full name
 * `alias` : `String` — short alias for transfer purposes
 * `default` : `Any` — default value
-* `readonly` : `boolean` — is editable by user (`false` by default)
+* `readonly` : `boolean` — is editable by user (`true` by default)
 * `accept` : `Function(Any)` ⇒ `boolean` — accept or decline a value
 * `adapt` : `Function(Any)` ⇒ `Any` — adapt a value before passing
 * `show` : `Function(Any)` ⇒ `string` — show value to a user
@@ -52,7 +52,7 @@ _Channel type descriptions are also planned in 2.0 or at some point_
 
 _(all properties are optional)_
 
-* `show` : `Function(DOMElement)` —
+* `show` : `Function(DOMElement, Any, Any)` — gets element, value and a value representation (as channel returned), may modify the value box, passed as first argument;
 * `edit` : `Function(DOMElement, Inlet, KefirStream)` ⇒ `KefirStream` — gets value element to modify for editing and a stream of incoming values, should return a stream of outgoing values
 
 ## Node Renderer
