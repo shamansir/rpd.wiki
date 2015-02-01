@@ -52,7 +52,7 @@ _Channel type descriptions are also planned in 2.0 or at some point_
 
 _(all properties are optional)_
 
-* `show` : `Function(DOMElement, Any, Any)` — gets element, value and a value representation (as channel returned), may modify the value box, passed as first argument;
+* `show` : `Function(DOMElement, Any[, Any])` — gets element, value and, in case of inlet, a value representation (as `channel.show` returned), may modify the value box, passed as the first argument;
 * `edit` : `Function(DOMElement, Inlet, KefirStream)` ⇒ `KefirStream` — gets value element to modify for editing and a stream of incoming values, should return a stream of outgoing values
 
 ## Node Renderer
