@@ -9,14 +9,14 @@
 
 _(all properties are optional, except `name` or `alias`, one of them is required)_
 
-* `name` : `String` — full name
-* `alias` : `String` — short alias for transfer purposes
-* `default` : `Any` — default value
-* `readonly` : `boolean` — is editable by user (`true` by default)
-* `accept` : `Function(Any)` ⇒ `boolean` — accept or decline a value
-* `adapt` : `Function(Any)` ⇒ `Any` — adapt a value before passing
-* `show` : `Function(Any)` ⇒ `string` — show value to a user
-* `tune` : `Function(KefirStream)` ⇒ `KefirStream` — tune up updates stream
+* `name` : `String` — inlet & outlet — full name
+* `alias` : `String` — inlet & outlet — short alias for transfer purpose
+* `default` : `Any` — inlet & outlet — default value
+* `readonly` : `boolean` — inlet — is editable by user (`true` by default)
+* `accept` : `Function(Any)` ⇒ `boolean` — inlet — accept or decline a value
+* `adapt` : `Function(Any)` ⇒ `Any` — inlet & outlet — adapt a value before passing
+* `show` : `Function(Any)` ⇒ `string` — inlet & outlet — show value to a user
+* `tune` : `Function(KefirStream)` ⇒ `KefirStream` — inlet — tune up updates stream
 
 ## Node Type
 
