@@ -30,7 +30,7 @@ _(all properties are optional)_
     * `type` : `<id>` — type of the channel
     * `default` : `Any` — default value
     * `hidden` : `boolean` — is hidden or not (`false` by default)
-    * `readonly` : `boolean` — is editable by user (`false` by default)
+    * `readonly` : `boolean` — is editable by user (`false` by default, but works only if channel `readonly` property also set to `false`)
     * `cold` : `boolean` — if `true`, updates are not triggered with this inlet, but its value is stored (`false` by default)
 * `outlets` : `Object(alias: Object)`
     * `type` : `<id>` — type of the channel
